@@ -1,5 +1,5 @@
 * Alexandre
-* Bruna - Campus Party
+* Bruna    - Campus Party
 * Edson
 * Fábio T.
 * João
