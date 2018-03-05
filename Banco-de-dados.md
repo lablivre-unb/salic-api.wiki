@@ -2,6 +2,7 @@ Acessar o banco de dados local com SQLite:
 ==========================================
 
 No arquivo salic_api/models/base.py altere os valores das seguintes variaveis:
+
 use_sqlite = True
 
 No arquivo salic_api/models/base.py altere os valores das seguintes variaveis:
