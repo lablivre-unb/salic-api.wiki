@@ -26,9 +26,11 @@ Acessar o banco de dados local pela VPN:
 Certifique-se de que a VPN esteja conectada
 
 No arquivo salic_api/models/base.py altere os valores das seguintes variaveis:
+
 use_sqlite = False
 
 No arquivo salic_api/models/base.py altere os valores das seguintes variaveis:
+
 SQL_DRIVER = 'pyodbc'
 
 DATABASE_HOST = env.get('DATABASE_HOST', 'localhost')
