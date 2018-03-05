@@ -1,5 +1,5 @@
 * Alexandre
-* Bruna    - Campus Party
+* Bruna
 * Edson
 * Fábio T.
 * João
@@ -7,4 +7,4 @@
 * Marcos
 * Marlon
 * Navarro
-* Temporim - Campus Party
+* Temporim
